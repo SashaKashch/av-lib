@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Upload</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<nav>
+<div class="logo">Aviation Library</div>
+
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/about">About</a></li>
+<li><a href="/literature">Literature</a></li>
+<li><a href="/upload">Upload Work</a></li>
+<li><a href="/verify">Verify</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<h1>Upload Student Work</h1>
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+
+<input type="file" name="paper" required>
+
+<button type="submit">Upload</button>
+
+</form>
+
+<p>{{ .msg }}</p>
+
+</div>
+
+</body>
+</html>

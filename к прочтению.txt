@@ -1,0 +1,13 @@
+для запуска необходимо прописать в консоли две команды поочередно, либо в среде для программирования
+
+go mod tidy
+go run main.go
+
+запустить на http://localhost:8080
+
+далее запустить докер также через консоль
+
+docker build -t aviation-library .
+docker run -p 8080:8080 aviation-library
+
+и открыть ссылку http://localhost:8080
